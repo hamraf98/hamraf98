@@ -36,7 +36,7 @@ I focus on game environments: modeling, texturing, lighting and optimization, of
 - **[Hexa Sort](https://play.google.com/store/apps/details?id=com.gamebrain.hexasort)** on Google Play
 - **[Pro Golf: Real Cash](https://apps.apple.com/us/app/pro-golf-real-cash/id6449768318)** on the App Store
 - **[Scary Teacher 3D](https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.hellgame)** on Google Play
-- **Killer Clown 3D** on Google Play
+- **[Killer Clown 3D](https://play.google.com/store/apps/details?id=com.al.scaryclownescape)** on Google Play
 
 ## Experience
 
